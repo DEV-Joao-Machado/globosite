@@ -7,7 +7,7 @@ a{
 }
 body{
     margin: 0;
-    overflow-x: hidden;
+    overflow-x: clip;
 
     background-color: #f2f4f7;
 
@@ -2304,10 +2304,19 @@ footer p{
         text-align: center;
     }
     .origin video{
-        display: none;
+        width: 100%;
+        height: 90vw;
+
+        object-fit: cover;
     }
-    .origin{
-        background-image: url(pictures/background.jpg);
+    .main-2{
+        flex-direction: column;
+    }
+    .m2-text{
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
     }
     .heros{
         display: none ;
