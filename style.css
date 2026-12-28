@@ -220,10 +220,17 @@ footer p{
     justify-content: center;
     align-items: center;
 
-    width: 100%;
-    height: 5vw;
+    width: max-content;
+    height: max-content;
+
+    padding: 0.5%;
+
+    min-width: 70%;
+    min-height: 3.5vw;
 
     border-radius: 20px;
+
+    background-color: #3189c9;
 
     gap: 5%;
 }
@@ -884,17 +891,15 @@ footer p{
 }
 
 .box-2-topinfo{
-
     display: flex;
 
-    justify-content:center;
+    justify-content: center;
     align-items: center;
 
     width: 100%;
     height: 10%;
 }
 .box-2-topinfo h1{
-    margin-right: 20px;
 
     color: white;
 
@@ -1255,7 +1260,7 @@ footer p{
     justify-content: center;
     align-items: center;
 
-    background-color: white;
+    background-color: transparent;
     width: 40%;
     height: 500px;
 
@@ -1273,7 +1278,7 @@ footer p{
     justify-content: center;
     align-items: center;
 
-    background-color: white;
+    background-color: transparent;
     width: 40%;
     height: 500px;
 
@@ -1291,7 +1296,7 @@ footer p{
     justify-content: center;
     align-items: center;
 
-    background-color: white;
+    background-color: transparent;
     width: 40%;
     height: 500px;
 
@@ -1309,7 +1314,7 @@ footer p{
     justify-content: center;
     align-items: center;
 
-    background-color: white;
+    background-color: transparent;
     width: 40%;
     height: 500px;
 
@@ -1328,8 +1333,6 @@ footer p{
 
     justify-content: start;
     align-items: end;
-
-    background-color: green;
 
     background-image: url(pictures/img12.jpg);
     background-position: center;
@@ -1380,8 +1383,6 @@ footer p{
 
     justify-content: start;
     align-items: end;
-
-    background-color: green;
 
     background-image: url(pictures/img1.jpg);
     background-position: center;
@@ -1434,8 +1435,6 @@ footer p{
     justify-content: start;
     align-items: end;
 
-    background-color: green;
-
     background-image: url(pictures/img6.jpg);
     background-position: center;
     background-size: cover;
@@ -1487,9 +1486,7 @@ footer p{
     justify-content: start;
     align-items: end;
 
-    background-color: green;
-
-    background-image: url(pictures/img11.jpg);
+    background-image: url(pictures/img7.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -2268,9 +2265,12 @@ footer p{
 
     .card{
         width: 100%;
-        height: 45vw;
+        height: max-content;
+        min-height: 45vw;
 
         border-radius: 0px;
+
+        padding-bottom: 2px;
     }
 
     .index-footer{
@@ -2325,18 +2325,19 @@ footer p{
         justify-content: center;
         align-items: center;
 
-        text-align: center;
+
     }
     .box-2-topinfo h1{
-        
-        text-align: center;
 
-        justify-content: center;
-        align-items: center;
+        width: 80%;
     }
 
     .index-main-2{
+        width: 95%;
         height: 100%;
+    }
+    .main-2-box{
+        width: 100%;
     }
     .index-box-2-100p{
         width: 100%;
@@ -2360,6 +2361,8 @@ footer p{
     }
     .index-main{
         flex-direction: column;
+
+        width: 95%;
     }
     .index-box{
         width: 100%;
@@ -2385,44 +2388,135 @@ footer p{
         height: 100%;
 
         margin: 50px 0 50px 0;
+
+        justify-content: center;
+        align-items: center;
+
+        margin: 0;
     }
     .services-box{
         flex-direction: column;
 
         height: 100%;
+
+        margin: 0;
         
     }
     .service-1{
-        width: 100%;
+        width: 90%;
+        height: 600px;
+
+        filter: 
+            drop-shadow(0px 40px 80px rgba(0,0,0,0.7))
+        ;
+        
+        transition: 0.3s;
+    }
+    .service-1:hover{
+        transform: 
+            translateY(-20px)
+        ;
     }
     .sbox1-0p{
-        background-size: 100%;
+        background-size: cover;
+        animation: none;
 
+    }
+    .sbox1-100p p{
+        font-size: 14px;
+    }
+    .sbox1-0p:hover{
+        animation: none;
+
+        
     }
     .service-2{
-        width: 100%;
+        width: 95%;
+        height: 600px;
+
+        filter: 
+            drop-shadow(0px 40px 80px rgba(0,0,0,0.7))
+        ;
+        
+        transition: 0.3s;
+    }
+    .service-2:hover{
+        transform: 
+            translateY(-20px)
+        ;
     }
     .sbox2-0p{
-        background-size: 100%;
+        background-size: cover;
+        animation: none;
 
+    }
+    .sbox2-100p p{
+        font-size: 14px;
+    }
+    .sbox2-0p:hover{
+        animation: none;
+
+        
     }
     .service-3{
-        width: 100%;
+        width: 95%;
+        height: 600px;
+
+        filter: 
+            drop-shadow(0px 40px 80px rgba(0,0,0,0.7))
+        ;
+        
+        transition: 0.3s;
+    }
+    .service-3:hover{
+        transform: 
+            translateY(-20px)
+        ;
     }
     .sbox3-0p{
-        background-size: 100%;
+        background-size: cover;
+        animation: none;
 
+    }
+    .sbox3-100p p{
+        font-size: 14px;
+    }
+    .sbox3-0p:hover{
+        animation: none;
+
+        
     }
     .service-4{
-        width: 100%;
+        width: 95%;
+        height: 600px;
+
+        filter: 
+            drop-shadow(0px 40px 80px rgba(0,0,0,0.7))
+        ;
+        
+        transition: 0.3s;
+    }
+    .service-4:hover{
+        transform: 
+            translateY(-20px)
+        ;
     }
     .sbox4-0p{
-        background-size: 100%;
+        background-size: cover;
+        animation: none;
+    }
+    .sbox4-100p p{
+        font-size: 15px;
+    }
+    .sbox4-0p:hover{
+        animation: none;
 
+        
     }
 
-
-    
+    .mosaic{
+        margin: 40px 0px 40px 0;
+    }
 
 }
 
