@@ -8,6 +8,21 @@
     <title>GloboCT</title>
 </head>
 <body>
+
+    <div class="loadfirst">
+        <div class="loadfirst-main">
+            <img class="loadlogo" src="pictures/logo.png" alt="">
+            <div class="loading-sec"><h1>Carregando</h1> <img src="pictures/loading.gif" alt=""></div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
     <div class="topbar">
         <div class="topbar-0"></div>
         <div class="topbar-50"></div>
@@ -76,7 +91,8 @@
                     <div class="arrow-1" onclick="imgchange(0);"><p>◀</p></div>
 
                     <div class="m2-logo-boxslide">
-                        <img src="pictures/logo.png" alt="" id="imgc" draggable="false">
+                        <img class="imgsrc" src="pictures/logo.png" alt="" id="imgc" draggable="false">
+
 
                     </div>
 
@@ -599,33 +615,52 @@
     function imgcompare(){
             if (imagecarousel === 0){
                 imagechanger.src="pictures/logo.png"
+                document.querySelector(".m2-logo-boxslide").style.transform = "";
+                
             }
             else if(imagecarousel === 1){
                 imagechanger.src="pictures/img1.jpg"
+                
+                
             }
             else if(imagecarousel === 2){
                 imagechanger.src="pictures/img2.jpg"
+                
+                
             }
             else if(imagecarousel === 3){
                 imagechanger.src="pictures/img3.jpg"
+                
+                
+
             }
             else if(imagecarousel === 4){
                 imagechanger.src="pictures/img4.jpg"
+                
+
+                
             }
             else if(imagecarousel === 5){
+                
                 imagechanger.src="pictures/img5.jpg"
+                
+                
             }
             else if(imagecarousel === 6){
                 imagechanger.src="pictures/img6.jpg"
+                
             }
             else if(imagecarousel === 7){
                 imagechanger.src="pictures/img7.jpg"
+                
             }
             else if(imagecarousel === 8){
                 imagechanger.src="pictures/img8.jpg"
+                
             }
             else if(imagecarousel === 9){
                 imagechanger.src="pictures/img9.jpg"
+                
             }
             else if(imagecarousel === 10){
                 imagechanger.src="pictures/img10.jpg"
