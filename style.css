@@ -494,6 +494,8 @@ footer p{
     width: 25vw;
 
     aspect-ratio: 1/1;
+
+    animation: fade-in 1s ease;
 }
 .m2-logo-boxslide img{
     width: 100%;
@@ -2252,6 +2254,9 @@ footer p{
     .phone-menu{
         display: flex;
     }
+    .topbar-0{
+        display: none;
+    }
 
     
     .topbar-50{
@@ -2308,15 +2313,25 @@ footer p{
         height: 90vw;
 
         object-fit: cover;
+
+        animation: fade-in 3s ease forwards;
     }
     .main-2{
-        flex-direction: column;
+        flex-direction: column-reverse;
     }
     .m2-text{
         justify-content: center;
         align-items: center;
 
         text-align: center;
+    }
+    .m2-text p{
+        text-align: center;
+        padding: 2px;
+    }
+    .m2-text h1{
+        text-align: center;
+        padding: 2px;
     }
     .heros{
         display: none ;
@@ -2348,6 +2363,10 @@ footer p{
     .main-2-box{
         width: 100%;
     }
+    .index-box{
+        
+    filter: drop-shadow(0px -10px 30px rgba(0,0,0,0.8));
+    }
     .index-box-2-100p{
         width: 100%;
         height: 30%;
@@ -2358,6 +2377,9 @@ footer p{
 
         justify-content: center;
         align-items: center;
+    }
+    .index-box-2-100p video{
+        width: 100%;
     }
     .box-2-mini-galery{
 
@@ -2411,8 +2433,12 @@ footer p{
         margin: 0;
         
     }
+
+
+
+    
     .service-1{
-        width: 90%;
+        width: 95%;
         height: 600px;
 
         filter: 
@@ -2420,6 +2446,8 @@ footer p{
         ;
         
         transition: 0.3s;
+
+        margin: 40px 0px 20px 0px;
     }
     .service-1:hover{
         transform: 
@@ -2429,16 +2457,34 @@ footer p{
     .sbox1-0p{
         background-size: cover;
         animation: none;
+        
+    }
 
+    .sbox1-0p h1{
+        transition: 0.2s;
+    }
+    .sbox1-100p{
+        transition: 0.8s;
+    }
+    .sbox1-100p:hover{
+        height: 40%;
+
+        text-align: center;
+    }
+    .sbox1-0p:hover h1{
+        font-size: 120%;
     }
     .sbox1-100p p{
         font-size: 14px;
     }
     .sbox1-0p:hover{
         animation: none;
-
-        
+        height: 90%;
     }
+
+
+
+
     .service-2{
         width: 95%;
         height: 600px;
@@ -2447,7 +2493,9 @@ footer p{
             drop-shadow(0px 40px 80px rgba(0,0,0,0.7))
         ;
         
-        transition: 0.3s;
+        transition: 0.8s;
+
+        margin: 40px 0px 20px 0px;
     }
     .service-2:hover{
         transform: 
@@ -2459,14 +2507,33 @@ footer p{
         animation: none;
 
     }
+    
+    
+    .sbox2-0p h1{
+        transition: 0.2s;
+    }
+    .sbox2-100p{
+        transition: 0.8s;
+    }
+    .sbox2-100p:hover{
+        height: 40%;
+
+        text-align: center;
+    }
+    .sbox2-0p:hover h1{
+        font-size: 120%;
+    }
     .sbox2-100p p{
         font-size: 14px;
     }
     .sbox2-0p:hover{
         animation: none;
-
-        
+        height: 90%;
     }
+
+
+
+
     .service-3{
         width: 95%;
         height: 600px;
@@ -2476,6 +2543,8 @@ footer p{
         ;
         
         transition: 0.3s;
+
+        margin: 40px 0px 20px 0px;
     }
     .service-3:hover{
         transform: 
@@ -2487,17 +2556,37 @@ footer p{
         animation: none;
 
     }
+   
+    .sbox3-0p h1{
+        transition: 0.2s;
+    }
+    .sbox3-100p{
+        transition: 0.8s;
+    }
+    .sbox3-100p:hover{
+        height: 40%;
+
+        text-align: center;
+    }
+    .sbox3-0p:hover h1{
+        font-size: 120%;
+    }
     .sbox3-100p p{
         font-size: 14px;
     }
     .sbox3-0p:hover{
         animation: none;
-
-        
+        height: 90%;
     }
+
+
+
+
     .service-4{
         width: 95%;
         height: 600px;
+
+        margin: 40px 0px 40px 0px;
 
         filter: 
             drop-shadow(0px 40px 80px rgba(0,0,0,0.7))
@@ -2514,13 +2603,28 @@ footer p{
         background-size: cover;
         animation: none;
     }
+
+    .sbox4-0p h1{
+        transition: 0.2s;
+    }
+    .sbox4-100p{
+        transition: 0.8s;
+        
+    }
+    .sbox4-100p:hover{
+        height: 40%;
+
+        text-align: center;
+    }
+    .sbox4-0p:hover h1{
+        font-size: 120%;
+    }
     .sbox4-100p p{
-        font-size: 15px;
+        font-size: 14px;
     }
     .sbox4-0p:hover{
         animation: none;
-
-        
+        height: 90%;
     }
 
     .mosaic{
